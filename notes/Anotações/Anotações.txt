@@ -1,0 +1,10 @@
+
+Lembrar de sempre que o codigo repetir em varios eventos
+podemos criar uma função para ele e assim evitar de escrever sempre o mesmo
+codigo varias vezes
+
+Mesma coisa com variaveis, em vez de mudar manualmente valores 1 por 1
+Crio uma variavel para ela e assim modifico ela apenas uma vez na variavel
+
+Lembrar que quando for usar um draw_set resetar eles no final do codigo
+utilizando -1
